@@ -1,0 +1,6 @@
+{
+  "name": "WordCraft",
+  "description": "A Words of Wonders-inspired English vocabulary puzzle game themed around the Four Seasons of Iran, featuring interactive crossword gameplay, Text-to-Speech pronunciation, on-demand RTL/LTR translations, and Flip Flashcard and Multiple-Choice Quiz review modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
